@@ -8,8 +8,12 @@ Un immeuble sans fin. Chaque contributeur envoie une photo de lui chez lui ; un 
 
 - **PEGI** : 7
 - **Permissivité** : Modéré
-- **Images** : réinterprétées
+- **Images** : réinterprétées (fichier, caméra)
 - **JavaScript** : non
+- **Sons** : non
+- **Aperçu avant ajout** : oui
+- **Texte dans les images** : non
+- **Prompt par défaut** : Moi chez moi
 - **Fusion automatique** : oui
 - **Grossièretés** : non
 - **Violence** : non
