@@ -15,6 +15,7 @@ Un immeuble sans fin. Chaque contributeur envoie une photo de lui chez lui ; un 
 - **Texte dans les images** : non
 - **Prompt par défaut** : Moi chez moi
 - **Nom des contributions** : pseudo
+- **Une contribution par personne et par étage** : oui
 - **Fusion automatique** : oui
 - **Grossièretés** : non
 - **Violence** : non
