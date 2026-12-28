@@ -14,6 +14,7 @@ Un immeuble sans fin. Chaque contributeur envoie une photo de lui chez lui ; un 
 - **Aperçu avant ajout** : oui
 - **Texte dans les images** : non
 - **Prompt par défaut** : Moi chez moi
+- **Nom des contributions** : pseudo
 - **Fusion automatique** : oui
 - **Grossièretés** : non
 - **Violence** : non
@@ -28,7 +29,7 @@ Un immeuble sans fin. Chaque contributeur envoie une photo de lui chez lui ; un 
 
 - Style imposé : gouache de livre illustré, pièce vue de face comme une maison de poupée en coupe, mur du fond parallèle à l'image, la pièce remplit tout le cadre.
 - Un habitant principal, adulte ou non identifiable, avec ses animaux s'il y en a.
-- Le nom présente l'habitant (« Odile, gardienne de jungle »). La légende est une phrase courte qui révèle une petite manie ou un secret inoffensif.
+- Aucun prénom, métier, légende ni histoire inventés : l'appartement porte seulement le pseudo du contributeur, ou « Anonyme ».
 - La photo d'origine n'est jamais publiée. Le visage ne permet pas de reconnaître la personne.
 
 ## Priorités secondaires
