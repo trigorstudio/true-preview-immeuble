@@ -25,6 +25,8 @@ Une maison sans fin, partagée entre voisins. Chaque contributeur envoie une pho
 - **Drogues / alcool** : non
 - **Jeux d'argent** : non
 - **Discrimination / haine** : non
+- **Langue du créateur** : français
+- **Exemple de suggestion** : visiter la maison de nuit
 
 ## Priorités primordiales
 
